@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="assets/typing-banner.svg" alt="Shanmukh — Backend Development and AI/ML" width="100%" />
@@ -25,7 +26,9 @@ Hey! I'm **Shanmukh**, a Computer Science and Engineering student interested in 
 
 </td>
 <td width="30%" align="center" valign="middle">
-<img src="assets/pixel-avatar.gif?v=2" width="180" alt="Shanmukh's animated pixel-art avatar" />
+
+<img src="assets/pixel-avatar.gif?v=4" width="180" alt="Shanmukh's animated full-character pixel-art avatar" />
+
 </td>
 </tr>
 </table>
@@ -89,7 +92,7 @@ Learning machine learning concepts, Python workflows, data preparation, and how 
 
 <img src="assets/pixel-divider.svg" width="100%" alt="Pixel divider" />
 
-<img src="assets/section-06-activity.svg?v=2" width="100%" alt="04 — GitHub activity" />
+<img src="assets/section-06-activity.svg?v=3" width="100%" alt="04 — GitHub activity" />
 
 <div align="center">
 
@@ -102,7 +105,7 @@ Learning machine learning concepts, Python workflows, data preparation, and how 
 
 <img src="assets/pixel-divider.svg" width="100%" alt="Pixel divider" />
 
-<img src="assets/section-07-connect.svg?v=2" width="100%" alt="05 — Connect" />
+<img src="assets/section-07-connect.svg?v=3" width="100%" alt="05 — Connect" />
 
 <div align="center">
 
