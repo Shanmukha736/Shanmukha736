@@ -58,7 +58,7 @@ Learning machine learning concepts, Python workflows, data preparation, and how 
 
 <img src="assets/pixel-divider.svg" width="100%" alt="Pixel divider" />
 
-<img src="assets/section-03-toolkit.svg" width="100%" alt="03 — Toolkit" />
+<img src="assets/section-03-toolkit.svg" width="100%" alt="03 — Toolkit and stack" />
 
 **Languages**
 
@@ -79,7 +79,6 @@ Learning machine learning concepts, Python workflows, data preparation, and how 
 **AI/ML & data**
 
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-263A35?style=flat-square)
-![Python](https://img.shields.io/badge/Python-263A35?style=flat-square&logo=python&logoColor=E6EDF3)
 
 **Frontend & developer tools**
 
