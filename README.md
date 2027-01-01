@@ -110,11 +110,11 @@ Learning machine learning concepts, Python workflows, data preparation, and how 
 
 <div align="center">
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/salagrama-shanmukh-chintamani-sharma-6a1750337/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 &nbsp;
-<a href="mailto:YOUR_GMAIL_ADDRESS">
+<a href="mailto:sshanmukh2112@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
 </a>
 
