@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="assets/typing-banner.svg" alt="Shanmukh — Backend Development and AI/ML" width="100%" />
@@ -25,7 +26,9 @@ Hey! I'm **Shanmukh**, a Computer Science and Engineering student interested in 
 
 </td>
 <td width="30%" align="center" valign="middle">
-<img src="assets/pixel-avatar.webp" width="180" alt="Shanmukh's pixel-art avatar" />
+
+<img src="./assets/pixel-avatar.gif" width="180" alt="Shanmukh's animated pixel-art avatar" />
+
 </td>
 </tr>
 </table>
