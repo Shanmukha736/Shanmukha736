@@ -3,9 +3,9 @@
 <img src="assets/typing-banner.svg" alt="Shanmukha — Computer Science Student and Developer" width="100%" />
 
 <p>
-  <a href="https://github.com/Shanmukha736"><img src="https://img.shields.io/badge/GitHub-Shanmukha736-76534F?style=flat-square&logo=github&logoColor=F5E6D3" alt="GitHub" /></a>
-  <img src="https://img.shields.io/badge/Focus-Backend%20Development-76534F?style=flat-square" alt="Backend Development" />
-  <img src="https://img.shields.io/badge/Currently-Learning-76534F?style=flat-square" alt="Currently Learning" />
+  <a href="https://github.com/Shanmukha736"><img src="https://img.shields.io/badge/GitHub-Shanmukha736-30363d?style=flat-square&logo=github&logoColor=e6edf3" alt="GitHub" /></a>
+  <img src="https://img.shields.io/badge/Focus-Backend%20Development-30363d?style=flat-square" alt="Backend Development" />
+  <img src="https://img.shields.io/badge/Currently-Learning-30363d?style=flat-square" alt="Currently Learning" />
 </p>
 
 </div>
@@ -40,29 +40,29 @@ Hey! I'm **Shanmukha**, a Computer Science and Engineering student who enjoys bu
 
 **Languages**
 
-![Java](https://img.shields.io/badge/Java-76534F?style=flat-square&logo=openjdk&logoColor=F5E6D3)
-![Python](https://img.shields.io/badge/Python-76534F?style=flat-square&logo=python&logoColor=F5E6D3)
-![C](https://img.shields.io/badge/C-76534F?style=flat-square&logo=c&logoColor=F5E6D3)
-![C++](https://img.shields.io/badge/C%2B%2B-76534F?style=flat-square&logo=cplusplus&logoColor=F5E6D3)
-![SQL](https://img.shields.io/badge/SQL-76534F?style=flat-square&logo=postgresql&logoColor=F5E6D3)
-![JavaScript](https://img.shields.io/badge/JavaScript-76534F?style=flat-square&logo=javascript&logoColor=F5E6D3)
+![Java](https://img.shields.io/badge/Java-30363d?style=flat-square&logo=openjdk&logoColor=e6edf3)
+![Python](https://img.shields.io/badge/Python-30363d?style=flat-square&logo=python&logoColor=e6edf3)
+![C](https://img.shields.io/badge/C-30363d?style=flat-square&logo=c&logoColor=e6edf3)
+![C++](https://img.shields.io/badge/C%2B%2B-30363d?style=flat-square&logo=cplusplus&logoColor=e6edf3)
+![SQL](https://img.shields.io/badge/SQL-30363d?style=flat-square&logo=postgresql&logoColor=e6edf3)
+![JavaScript](https://img.shields.io/badge/JavaScript-30363d?style=flat-square&logo=javascript&logoColor=e6edf3)
 
 **Backend & databases**
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-39302F?style=flat-square&logo=springboot&logoColor=F5E6D3)
-![REST APIs](https://img.shields.io/badge/REST_APIs-39302F?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-39302F?style=flat-square&logo=postgresql&logoColor=F5E6D3)
-![MySQL](https://img.shields.io/badge/MySQL-39302F?style=flat-square&logo=mysql&logoColor=F5E6D3)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-21262d?style=flat-square&logo=springboot&logoColor=e6edf3)
+![REST APIs](https://img.shields.io/badge/REST_APIs-21262d?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-21262d?style=flat-square&logo=postgresql&logoColor=e6edf3)
+![MySQL](https://img.shields.io/badge/MySQL-21262d?style=flat-square&logo=mysql&logoColor=e6edf3)
 
 **Frontend & tools**
 
-![HTML5](https://img.shields.io/badge/HTML5-76534F?style=flat-square&logo=html5&logoColor=F5E6D3)
-![CSS3](https://img.shields.io/badge/CSS3-76534F?style=flat-square&logo=css3&logoColor=F5E6D3)
-![React](https://img.shields.io/badge/React-76534F?style=flat-square&logo=react&logoColor=F5E6D3)
-![Git](https://img.shields.io/badge/Git-39302F?style=flat-square&logo=git&logoColor=F5E6D3)
-![GitHub](https://img.shields.io/badge/GitHub-39302F?style=flat-square&logo=github&logoColor=F5E6D3)
-![Maven](https://img.shields.io/badge/Maven-39302F?style=flat-square&logo=apachemaven&logoColor=F5E6D3)
-![VS Code](https://img.shields.io/badge/VS_Code-39302F?style=flat-square&logo=visualstudiocode&logoColor=F5E6D3)
+![HTML5](https://img.shields.io/badge/HTML5-30363d?style=flat-square&logo=html5&logoColor=e6edf3)
+![CSS3](https://img.shields.io/badge/CSS3-30363d?style=flat-square&logo=css3&logoColor=e6edf3)
+![React](https://img.shields.io/badge/React-30363d?style=flat-square&logo=react&logoColor=e6edf3)
+![Git](https://img.shields.io/badge/Git-21262d?style=flat-square&logo=git&logoColor=e6edf3)
+![GitHub](https://img.shields.io/badge/GitHub-21262d?style=flat-square&logo=github&logoColor=e6edf3)
+![Maven](https://img.shields.io/badge/Maven-21262d?style=flat-square&logo=apachemaven&logoColor=e6edf3)
+![VS Code](https://img.shields.io/badge/VS_Code-21262d?style=flat-square&logo=visualstudiocode&logoColor=e6edf3)
 
 ## `03` — Selected work
 
@@ -84,8 +84,8 @@ Hey! I'm **Shanmukha**, a Computer Science and Engineering student who enjoys bu
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Shanmukha736&show_icons=true&hide_border=true&bg_color=282020&title_color=D8B8A8&icon_color=C49A87&text_color=E8DDD4" height="165" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shanmukha736&layout=compact&hide_border=true&bg_color=282020&title_color=D8B8A8&text_color=E8DDD4" height="165" alt="Most used languages" />
+<img src="assets/github-stats.svg" width="49%" alt="GitHub overview statistics" />
+<img src="assets/top-languages.svg" width="49%" alt="Most used programming languages" />
 
 <img src="assets/contribution-heatmap.svg" width="100%" alt="GitHub contribution heatmap" />
 
@@ -95,9 +95,8 @@ Hey! I'm **Shanmukha**, a Computer Science and Engineering student who enjoys bu
 
 <p>
   <a href="https://github.com/Shanmukha736">GitHub</a>
-  <!-- Replace the placeholders below with your real profile URLs. -->
-  · <a href="https://www.linkedin.com/">LinkedIn (add profile URL)</a>
-  · <a href="https://leetcode.com/">LeetCode (add profile URL)</a>
+  · <a href="https://www.linkedin.com/">LinkedIn</a>
+  · <a href="https://leetcode.com/">LeetCode</a>
 </p>
 
 ---

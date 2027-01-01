@@ -15,11 +15,14 @@ python scripts/prep_photo.py
 python scripts/make_ascii_svg.py
 python scripts/make_info_card.py
 python scripts/make_typing_banner.py
+python scripts/update_profile_stats.py
 ```
+
+The GitHub statistics and language cards are generated as local SVG files, so the README no longer depends on third-party stats image hosts. The initial cards contain placeholders until the workflow runs successfully.
 
 ## Contribution heatmap automation
 
-The workflow runs daily. If the default `GITHUB_TOKEN` cannot query the GraphQL contribution calendar for your account, create a fine-grained personal access token with the minimum required read access, add it as a repository Actions secret named `GH_TOKEN`, and update the workflow's `GH_TOKEN` environment value to `${{ secrets.GH_TOKEN }}`. Never commit a token to the repository.
+The workflow runs daily and can also be started manually from the Actions tab. It regenerates the local GitHub statistics, language card, and contribution heatmap. If the default `GITHUB_TOKEN` cannot query the GraphQL contribution calendar for your account, create a fine-grained personal access token with the minimum required read access, add it as a repository Actions secret named `GH_TOKEN`, and update the workflow's `GH_TOKEN` environment value to `${{ secrets.GH_TOKEN }}`. Never commit a token to the repository.
 
 ## Personalize before publishing
 

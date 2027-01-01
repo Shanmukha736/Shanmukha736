@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="74" viewBox="0 0 900 74">
-<rect width="900" height="74" rx="8" fill="#2B2222"/>
-<g fill="#76534F"><rect x="18" y="18" width="8" height="8"/><rect x="30" y="18" width="8" height="8"/><rect x="18" y="30" width="8" height="8"/><rect x="42" y="30" width="8" height="8"/></g>
-<path d="M70 37H830" stroke="#76534F" stroke-width="2" stroke-dasharray="5 8"/>
-<rect x="440" y="29" width="16" height="16" fill="#D8B8A8"/><rect x="444" y="33" width="8" height="8" fill="#2B2222"/>
-<g fill="#76534F"><rect x="850" y="18" width="8" height="8"/><rect x="862" y="18" width="8" height="8"/><rect x="850" y="30" width="8" height="8"/><rect x="874" y="30" width="8" height="8"/></g>
+<rect width="900" height="74" rx="8" fill="#161b22"/>
+<g fill="#30363d"><rect x="18" y="18" width="8" height="8"/><rect x="30" y="18" width="8" height="8"/><rect x="18" y="30" width="8" height="8"/><rect x="42" y="30" width="8" height="8"/></g>
+<path d="M70 37H830" stroke="#30363d" stroke-width="2" stroke-dasharray="5 8"/>
+<rect x="440" y="29" width="16" height="16" fill="#c9a0a0"/><rect x="444" y="33" width="8" height="8" fill="#161b22"/>
+<g fill="#30363d"><rect x="850" y="18" width="8" height="8"/><rect x="862" y="18" width="8" height="8"/><rect x="850" y="30" width="8" height="8"/><rect x="874" y="30" width="8" height="8"/></g>
 </svg>
