@@ -93,7 +93,7 @@ Learning machine learning concepts, Python workflows, data preparation, and how 
 
 <img src="assets/pixel-divider.svg" width="100%" alt="Pixel divider" />
 
-<img src="assets/section-04-activity.svg" width="100%" alt="04 — GitHub activity" />
+<img src="assets/section-06-activity.svg" width="100%" alt="04 — GitHub activity" />
 
 <div align="center">
 
@@ -106,16 +106,16 @@ Learning machine learning concepts, Python workflows, data preparation, and how 
 
 <img src="assets/pixel-divider.svg" width="100%" alt="Pixel divider" />
 
-<img src="assets/section-05-connect.svg" width="100%" alt="05 — Connect" />
+<img src="assets/section-07-connect.svg" width="100%" alt="05 — Connect" />
 
 <div align="center">
 
 <a href="YOUR_LINKEDIN_URL">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-263442?style=for-the-badge&logo=linkedin&logoColor=E6EDF3" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-
+&nbsp;
 <a href="mailto:YOUR_GMAIL_ADDRESS">
-  <img src="https://img.shields.io/badge/Gmail-Email%20Me-302C40?style=for-the-badge&logo=gmail&logoColor=E6EDF3" alt="Gmail"/>
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
 </a>
 
 </div>
