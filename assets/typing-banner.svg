@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210">
-<rect width="1000" height="210" rx="10" fill="#161b22"/>
-<rect x="14" y="14" width="972" height="182" rx="5" fill="none" stroke="#30363d" stroke-width="3"/>
-<g fill="#30363d"><rect x="34" y="34" width="12" height="12"/><rect x="50" y="34" width="12" height="12"/><rect x="34" y="50" width="12" height="12"/><rect x="938" y="148" width="12" height="12"/><rect x="954" y="148" width="12" height="12"/><rect x="954" y="164" width="12" height="12"/></g>
-<g fill="#c9a0a0" font-family="monospace">
-<text x="64" y="88" font-size="42" font-weight="bold" letter-spacing="2">SHANMUKHA</text>
-<text x="66" y="124" font-size="17" fill="#e6edf3">COMPUTER SCIENCE STUDENT  /  DEVELOPER</text>
-<text x="66" y="158" font-size="13" fill="#d8c3a5">Building software, one thoughtful step at a time.</text>
-</g>
-<rect x="66" y="172" width="10" height="10" fill="#c9a0a0"/><rect x="82" y="172" width="10" height="10" fill="#30363d"/><rect x="98" y="172" width="10" height="10" fill="#30363d"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220"><rect width="1000" height="220" rx="12" fill="#161B22"/><rect x="14" y="14" width="972" height="192" rx="6" fill="none" stroke="#30363D" stroke-width="3"/><g fill="#30363D"><rect x="34" y="34" width="12" height="12"/><rect x="50" y="34" width="12" height="12"/><rect x="34" y="50" width="12" height="12"/><rect x="938" y="154" width="12" height="12"/><rect x="954" y="154" width="12" height="12"/><rect x="954" y="170" width="12" height="12"/></g><g font-family="monospace"><text x="64" y="91" font-size="48" font-weight="700" fill="#A99BCB">SHANMUKH</text><text x="66" y="130" font-size="18" fill="#E6EDF3">COMPUTER SCIENCE STUDENT  /  DEVELOPER</text><text x="66" y="166" font-size="14" fill="#C9BFAE">Backend development · AI &amp; machine learning</text></g><rect x="66" y="183" width="10" height="10" fill="#A99BCB"/><rect x="82" y="183" width="10" height="10" fill="#7F9DB5"/><rect x="98" y="183" width="10" height="10" fill="#86A99A"/></svg>

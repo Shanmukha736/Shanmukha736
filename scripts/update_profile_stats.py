@@ -16,8 +16,8 @@ BG = "#161b22"
 BORDER = "#30363d"
 TEXT = "#e6edf3"
 MUTED = "#8b949e"
-ACCENT = "#c9a0a0"
-SAND = "#d8c3a5"
+ACCENT = "#A99BCB"
+SAND = "#C9BFAE"
 
 
 def get(url):
@@ -68,10 +68,8 @@ card("GitHub overview", f"PUBLIC ACTIVITY  /  @{USERNAME}", [
 ], "github-stats.svg")
 
 items = lang_totals.most_common(5)
-if not items:
-    items = [("Java", 1), ("Python", 1), ("JavaScript", 1)]
 total = sum(value for _, value in items) or 1
-colors = [ACCENT, SAND, "#8b9bb4", "#9b8bb4", "#7da89b"]
+colors = [ACCENT, SAND, "#7F9DB5", "#A99BCB", "#86A99A"]
 bar_x, bar_y, bar_w, bar_h = 22, 83, 451, 10
 parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="495" height="174" viewBox="0 0 495 174">',
          f'<rect x="1" y="1" width="493" height="172" rx="10" fill="{BG}" stroke="{BORDER}"/>',
@@ -79,17 +77,20 @@ parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="495" height="174" view
          f'<text x="22" y="55" fill="{MUTED}" font-family="Verdana,Arial,sans-serif" font-size="10">BY CODE BYTES  /  ORIGINAL PUBLIC REPOSITORIES</text>',
          f'<rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="5" fill="{BORDER}"/>']
 x = bar_x
-for i, (name, value) in enumerate(items):
-    segment = bar_w * value / total
-    parts.append(f'<rect x="{x:.1f}" y="{bar_y}" width="{max(1, segment):.1f}" height="{bar_h}" fill="{colors[i % len(colors)]}"/>')
-    x += segment
-for i, (name, value) in enumerate(items):
-    col = i % 3
-    row = i // 3
-    x = 22 + col * 155
-    y = 119 + row * 24
-    parts.append(f'<circle cx="{x+4}" cy="{y-4}" r="4" fill="{colors[i % len(colors)]}"/>')
-    parts.append(f'<text x="{x+14}" y="{y}" fill="{TEXT}" font-family="Verdana,Arial,sans-serif" font-size="11">{name}</text>')
+if items:
+    for i, (name, value) in enumerate(items):
+        segment = bar_w * value / total
+        parts.append(f'<rect x="{x:.1f}" y="{bar_y}" width="{max(1, segment):.1f}" height="{bar_h}" fill="{colors[i % len(colors)]}"/>')
+        x += segment
+    for i, (name, value) in enumerate(items):
+        col = i % 3
+        row = i // 3
+        x = 22 + col * 155
+        y = 119 + row * 24
+        parts.append(f'<circle cx="{x+4}" cy="{y-4}" r="4" fill="{colors[i % len(colors)]}"/>')
+        parts.append(f'<text x="{x+14}" y="{y}" fill="{TEXT}" font-family="Verdana,Arial,sans-serif" font-size="11">{name}</text>')
+else:
+    parts.append(f'<text x="22" y="119" fill="{MUTED}" font-family="Verdana,Arial,sans-serif" font-size="12">Language data will appear after the profile workflow runs.</text>')
 parts.append('</svg>')
 (ASSETS / "top-languages.svg").write_text(''.join(parts), encoding='utf-8')
 print("Generated assets/github-stats.svg and assets/top-languages.svg")

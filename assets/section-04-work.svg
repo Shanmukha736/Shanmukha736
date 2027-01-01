@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="76" viewBox="0 0 1000 76">
+<rect x="1.5" y="1.5" width="997" height="73" rx="8" fill="#161B22" stroke="#30363D" stroke-width="3"/>
+<rect x="18" y="18" width="10" height="10" fill="#A99BCB"/><rect x="32" y="18" width="10" height="10" fill="#30363D"/><rect x="18" y="32" width="10" height="10" fill="#30363D"/>
+<text x="62" y="47" font-family="monospace" font-size="24" font-weight="700" fill="#E6EDF3">04  /  SELECTED / WORK</text>
+<path d="M790 38h140" stroke="#30363D" stroke-width="2" stroke-dasharray="5 7"/>
+<rect x="945" y="27" width="10" height="10" fill="#A99BCB"/><rect x="959" y="27" width="10" height="10" fill="#30363D"/><rect x="959" y="41" width="10" height="10" fill="#30363D"/>
+</svg>

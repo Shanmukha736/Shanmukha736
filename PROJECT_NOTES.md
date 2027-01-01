@@ -2,7 +2,7 @@
 
 ## Setup
 
-1. Create a public repository named exactly `Shanmukha736` (same as your GitHub username).
+1. Create a public repository named exactly `Shanmukh736` (same as your GitHub username).
 2. Copy this project's contents into that repository's root.
 3. Keep `README.md`, `.github/`, `assets/`, `data/`, and `scripts/` at the repository root.
 4. Commit and push. GitHub will render the README from the root `README.md`.
@@ -29,3 +29,8 @@ The workflow runs daily and can also be started manually from the Actions tab. I
 - Replace the sample project rows in `README.md` with real projects and repository links.
 - Replace LinkedIn and LeetCode placeholder links with your own profile URLs.
 - Review the certifications and skill list for accuracy.
+
+
+## Profile identity
+
+The profile display name is **Shanmukh**. The main focus areas are **Backend Development** and **AI / Machine Learning**. The repository username remains `Shanmukha736` for GitHub URLs and API calls.
