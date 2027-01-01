@@ -1,3 +1,4 @@
+
 name: Update profile assets
 
 on:
@@ -8,9 +9,15 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-profile-assets
+  cancel-in-progress: true
+
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -24,9 +31,8 @@ jobs:
         run: pip install -r scripts/requirements.txt
 
       - name: Fetch contribution data
-        continue-on-error: true
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
           GITHUB_USERNAME: Shanmukha736
         run: python scripts/fetch_contributions.py
 
@@ -35,7 +41,7 @@ jobs:
 
       - name: Generate self-hosted GitHub statistics
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
           GITHUB_USERNAME: Shanmukha736
         run: python scripts/update_profile_stats.py
 
@@ -43,6 +49,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/contributions.json assets/contribution-heatmap.svg assets/github-stats.svg assets/top-languages.svg
+
+          git add data/contributions.json \
+            assets/contribution-heatmap.svg \
+            assets/github-stats.svg \
+            assets/top-languages.svg
+
           git diff --cached --quiet || git commit -m "chore: update profile activity"
           git push
