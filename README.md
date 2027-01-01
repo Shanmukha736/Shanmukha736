@@ -93,25 +93,7 @@ Learning machine learning concepts, Python workflows, data preparation, and how 
 
 <img src="assets/pixel-divider.svg" width="100%" alt="Pixel divider" />
 
-<img src="assets/section-04-work.svg" width="100%" alt="04 — Selected work" />
-
-I'm interested in projects that combine **backend engineering, useful product experiences, and applied AI/ML**.
-
-> Add your chosen repositories here when you're ready to feature them. Each project can have a short description, technology stack, and a direct repository link.
-
-<img src="assets/terminal-card.svg" width="100%" alt="Developer terminal card" />
-
-<img src="assets/pixel-divider.svg" width="100%" alt="Pixel divider" />
-
-<img src="assets/section-05-certifications.svg" width="100%" alt="05 — Certifications" />
-
-- AWS Certified Cloud Practitioner
-- ServiceNow Certified Implementation Specialist – Data Foundations (CMDB and CSDM)
-- Japanese Language NAT-TEST 5Q
-
-<img src="assets/pixel-divider.svg" width="100%" alt="Pixel divider" />
-
-<img src="assets/section-06-activity.svg" width="100%" alt="06 — GitHub activity" />
+<img src="assets/section-04-activity.svg" width="100%" alt="04 — GitHub activity" />
 
 <div align="center">
 
@@ -124,13 +106,17 @@ I'm interested in projects that combine **backend engineering, useful product ex
 
 <img src="assets/pixel-divider.svg" width="100%" alt="Pixel divider" />
 
-<img src="assets/section-07-connect.svg" width="100%" alt="07 — Connect" />
+<img src="assets/section-05-connect.svg" width="100%" alt="05 — Connect" />
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-263442?style=for-the-badge&logo=github&logoColor=E6EDF3)](https://github.com/Shanmukha736)
+<a href="YOUR_LINKEDIN_URL">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-263442?style=for-the-badge&logo=linkedin&logoColor=E6EDF3" alt="LinkedIn"/>
+</a>
 
-<!-- Add your LinkedIn and LeetCode URLs when ready. -->
+<a href="mailto:YOUR_GMAIL_ADDRESS">
+  <img src="https://img.shields.io/badge/Gmail-Email%20Me-302C40?style=for-the-badge&logo=gmail&logoColor=E6EDF3" alt="Gmail"/>
+</a>
 
 </div>
 
