@@ -1,26 +1,7 @@
-
-<svg xmlns="http://www.w3.org/2000/svg" width="950" height="72" viewBox="0 0 950 72">
-  <rect x="2" y="2" width="946" height="68" rx="9" fill="#161B22" stroke="#30363D" stroke-width="2.5"/>
-
-  <!-- Left pixel decoration -->
-  <rect x="17" y="15" width="10" height="10" fill="#86A99A"/>
-  <rect x="30" y="15" width="10" height="10" fill="#30363D"/>
-  <rect x="17" y="28" width="10" height="10" fill="#30363D"/>
-
-  <!-- Right pixel decoration -->
-  <rect x="900" y="15" width="10" height="10" fill="#86A99A"/>
-  <rect x="913" y="28" width="10" height="10" fill="#30363D"/>
-
-  <!-- Decorative dotted line -->
-  <path d="M735 36 H875" stroke="#30363D" stroke-width="2" stroke-dasharray="4 7"/>
-
-  <!-- Heading -->
-  <text x="55" y="45"
-        fill="#E6EDF3"
-        font-family="monospace"
-        font-size="22"
-        font-weight="bold"
-        letter-spacing="0.5">
-    05 / CONNECT / WITH ME
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="76" viewBox="0 0 1000 76">
+<rect x="1.5" y="1.5" width="997" height="73" rx="8" fill="#161B22" stroke="#30363D" stroke-width="3"/>
+<rect x="18" y="18" width="10" height="10" fill="#86A99A"/><rect x="32" y="18" width="10" height="10" fill="#30363D"/><rect x="18" y="32" width="10" height="10" fill="#30363D"/>
+<text x="62" y="47" font-family="monospace" font-size="24" font-weight="700" fill="#E6EDF3">05  /  CONNECT / WITH ME</text>
+<path d="M790 38h140" stroke="#30363D" stroke-width="2" stroke-dasharray="5 7"/>
+<rect x="945" y="27" width="10" height="10" fill="#86A99A"/><rect x="959" y="27" width="10" height="10" fill="#30363D"/><rect x="959" y="41" width="10" height="10" fill="#30363D"/>
 </svg>
